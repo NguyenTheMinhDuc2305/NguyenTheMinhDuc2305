@@ -11,9 +11,7 @@ I build practical AI systems, and I research how AI can perceive, understand and
 ### Highlights
 
 - **2026** · Runner-up, [Zalo AI Challenge 2026](https://znews.vn/zalo-ai-summit-2026-viec-don-gian-de-ai-giai-quyet-theo-cach-don-gian-post1703000.html), DataMate track (solo)
-- **2026** · DualTTA published in CVPR Findings 2026
 - **2025** · Best Paper Award at PRICAI 2025 for MMAP
-- **2025** · ViMed-PET published in the NeurIPS 2025 Datasets and Benchmarks Track
 - **2025** · Champion, [FPT AI Open Hackathon 2025](https://www.facebook.com/fptsmartcloud/posts/1154965989983047/), with team AI4LIFE-ViMed-AI
 
 ### Publications
